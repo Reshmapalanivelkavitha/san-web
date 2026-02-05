@@ -1,0 +1,756 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  color: #fff;
+  background: linear-gradient(135deg, #2c5364, #203a43, #0f2027);
+  overflow-x: hidden;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #00adb5;
+}
+
+.logo span {
+  color: #08d9d6;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #08d9d6;
+}
+
+.hero {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.hero-content h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.2em;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: #00adb5;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #08d9d6;
+  transform: scale(1.05);
+}
+
+.booking {
+  padding: 100px 50px;
+  padding-top: 120px;
+  text-align: center;
+  min-height: 80vh;
+}
+
+.booking h2 {
+  color: #08d9d6;
+  margin-bottom: 15px;
+  font-size: 2.5em;
+  text-shadow: 0 0 20px rgba(8, 217, 214, 0.3);
+}
+
+form {
+  max-width: 900px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 20px;
+  border: 1px solid rgba(8, 217, 214, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  text-align: left;
+}
+
+form h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 2px solid rgba(8, 217, 214, 0.3);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  color: #08d9d6;
+  font-weight: 500;
+  font-size: 0.95em;
+  display: flex;
+  align-items: center;
+}
+
+input, select, textarea {
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 2px solid rgba(8, 217, 214, 0.2);
+  outline: none;
+  font-size: 1em;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.9);
+  color: #2c5364;
+  transition: all 0.3s ease;
+  font-family: "Poppins", sans-serif;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #08d9d6;
+  background: rgba(255, 255, 255, 1);
+  box-shadow: 0 0 0 3px rgba(8, 217, 214, 0.1);
+  transform: translateY(-2px);
+}
+
+input:hover, select:hover, textarea:hover {
+  border-color: #00adb5;
+}
+
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #08d9d6;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+  font-family: "Poppins", sans-serif;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #999;
+  font-size: 0.95em;
+}
+
+/* Checkbox and radio groups */
+.form-group[style*="flex-direction: row"],
+.form-group[style*="display: flex"] {
+  flex-direction: row !important;
+  align-items: center;
+}
+
+.form-group[style*="display: flex"] label {
+  margin-bottom: 0;
+  font-weight: 400;
+  color: #fff;
+}
+
+/* Grid layout for better organization */
+@media (min-width: 768px) {
+  form {
+    padding: 50px;
+  }
+  
+  form > div[style*="margin-bottom: 30px"] {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    column-gap: 30px;
+  }
+  
+  form > div[style*="margin-bottom: 30px"] h3 {
+    grid-column: 1 / -1;
+  }
+  
+  form > div[style*="margin-bottom: 30px"] .form-group:has(textarea),
+  form > div[style*="margin-bottom: 30px"] .form-group:has(#specialRequests) {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Button styling */
+form button.btn {
+  width: 100%;
+  margin-top: 30px;
+  padding: 16px 30px;
+  font-size: 1.1em;
+  font-weight: 600;
+  background: linear-gradient(135deg, #00adb5, #08d9d6);
+  box-shadow: 0 4px 15px rgba(8, 217, 214, 0.4);
+  transition: all 0.3s ease;
+}
+
+form button.btn:hover {
+  background: linear-gradient(135deg, #08d9d6, #00adb5);
+  box-shadow: 0 6px 25px rgba(8, 217, 214, 0.6);
+  transform: translateY(-3px);
+}
+
+form button.btn:active {
+  transform: translateY(-1px);
+}
+
+.features {
+  padding: 100px 50px;
+  padding-top: 120px;
+  text-align: center;
+  min-height: 80vh;
+}
+
+.features h2 {
+  color: #08d9d6;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 15px;
+  width: 280px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(8, 217, 214, 0.2);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-10px);
+  border-color: #08d9d6;
+  box-shadow: 0 8px 25px rgba(8, 217, 214, 0.3);
+}
+
+.card h3 {
+  color: #08d9d6;
+  margin-bottom: 15px;
+  font-size: 1.3em;
+}
+
+.card p {
+  color: #ddd;
+  line-height: 1.6;
+  font-size: 0.95em;
+}
+
+.about, .contact {
+  padding: 80px 50px;
+  padding-top: 120px;
+  text-align: center;
+  min-height: 80vh;
+}
+
+.about h2, .contact h2 {
+  color: #08d9d6;
+  margin-bottom: 20px;
+}
+
+.contact form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.3);
+  font-size: 0.9em;
+}
+
+/* Additional Booking Page Enhancements */
+.booking > p {
+  animation: fadeInUp 0.8s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Section dividers */
+form > div[style*="margin-bottom: 30px"] {
+  animation: fadeIn 1s ease;
+  background: rgba(255, 255, 255, 0.02);
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 30px !important;
+  border: 1px solid rgba(8, 217, 214, 0.1);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+  .booking {
+    padding: 80px 20px;
+    padding-top: 100px;
+  }
+  
+  form {
+    padding: 30px 20px;
+  }
+  
+  .booking h2 {
+    font-size: 2em;
+  }
+  
+  form h3 {
+    font-size: 1.1em;
+  }
+  
+  .card {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+/* Hotel grid styling */
+.hotel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+#hotelSuggestions {
+  margin-top: 60px;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 20px;
+  border: 1px solid rgba(8, 217, 214, 0.2);
+}
+
+/* Input validation states */
+input:invalid:not(:placeholder-shown),
+select:invalid:not(:placeholder-shown),
+textarea:invalid:not(:placeholder-shown) {
+  border-color: #ff6b6b;
+}
+
+input:valid:not(:placeholder-shown),
+select:valid,
+textarea:valid:not(:placeholder-shown) {
+  border-color: #51cf66;
+}
+
+/* Custom scrollbar for textarea */
+textarea::-webkit-scrollbar {
+  width: 8px;
+}
+
+textarea::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+textarea::-webkit-scrollbar-thumb {
+  background: #08d9d6;
+  border-radius: 10px;
+}
+
+textarea::-webkit-scrollbar-thumb:hover {
+  background: #00adb5;
+}
+
+/* ============================================
+   CHATBOT STYLES - Rule-Based Chat Widget
+   ============================================ */
+
+/* Floating Chat Toggle Button */
+.chatbot-toggle {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #00adb5, #08d9d6);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(8, 217, 214, 0.4);
+  z-index: 999;
+  transition: all 0.3s ease;
+  border: none;
+  font-size: 1.5em;
+}
+
+.chatbot-toggle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 25px rgba(8, 217, 214, 0.6);
+}
+
+.chatbot-toggle.active {
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0);
+}
+
+.chatbot-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Chat Container */
+.chatbot-container {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 380px;
+  height: 600px;
+  background: linear-gradient(135deg, rgba(44, 83, 100, 0.95), rgba(32, 58, 67, 0.95));
+  border-radius: 15px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4);
+  display: none;
+  flex-direction: column;
+  z-index: 1000;
+  border: 1px solid rgba(8, 217, 214, 0.3);
+  backdrop-filter: blur(10px);
+  animation: slideUp 0.3s ease-out;
+}
+
+.chatbot-container.active {
+  display: flex;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Chat Header */
+.chatbot-header {
+  background: linear-gradient(135deg, #00adb5, #08d9d6);
+  padding: 20px;
+  border-radius: 15px 15px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid rgba(8, 217, 214, 0.4);
+}
+
+.chatbot-header-content h3 {
+  margin: 0;
+  font-size: 1.2em;
+  color: white;
+  font-weight: 600;
+}
+
+.chatbot-header-content p {
+  margin: 5px 0 0 0;
+  font-size: 0.85em;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 400;
+}
+
+/* Close Button */
+.chatbot-close-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  font-size: 1.3em;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chatbot-close-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.1);
+}
+
+/* Messages Container */
+.chatbot-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.chatbot-messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chatbot-messages::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+.chatbot-messages::-webkit-scrollbar-thumb {
+  background: #08d9d6;
+  border-radius: 10px;
+}
+
+.chatbot-messages::-webkit-scrollbar-thumb:hover {
+  background: #00adb5;
+}
+
+/* Message Bubbles */
+.chatbot-message {
+  display: flex;
+  animation: messageSlide 0.3s ease-out;
+}
+
+@keyframes messageSlide {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.chatbot-message.bot {
+  justify-content: flex-start;
+}
+
+.chatbot-message.user {
+  justify-content: flex-end;
+}
+
+.chatbot-message-content {
+  max-width: 75%;
+  padding: 12px 16px;
+  border-radius: 12px;
+  line-height: 1.4;
+  word-wrap: break-word;
+  font-size: 0.95em;
+}
+
+.chatbot-message.bot .chatbot-message-content {
+  background: rgba(8, 217, 214, 0.15);
+  color: #e0f7f6;
+  border-left: 3px solid #08d9d6;
+}
+
+.chatbot-message.user .chatbot-message-content {
+  background: linear-gradient(135deg, #00adb5, #08d9d6);
+  color: white;
+  border-radius: 12px;
+}
+
+/* Input Area */
+.chatbot-input-area {
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.2);
+  border-top: 1px solid rgba(8, 217, 214, 0.2);
+  border-radius: 0 0 15px 15px;
+}
+
+.chatbot-input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1.5px solid rgba(8, 217, 214, 0.3);
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #2c5364;
+  font-size: 0.95em;
+  font-family: "Poppins", sans-serif;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.chatbot-input:focus {
+  border-color: #08d9d6;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(8, 217, 214, 0.1);
+}
+
+.chatbot-input::placeholder {
+  color: #999;
+}
+
+.chatbot-send-btn {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #00adb5, #08d9d6);
+  border: none;
+  border-radius: 50%;
+  color: white;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+}
+
+.chatbot-send-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(8, 217, 214, 0.4);
+}
+
+.chatbot-send-btn:active {
+  transform: scale(0.95);
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .chatbot-container {
+    width: calc(100vw - 20px);
+    height: 70vh;
+    bottom: 10px;
+    right: 10px;
+    border-radius: 12px;
+  }
+
+  .chatbot-toggle {
+    bottom: 20px;
+    right: 20px;
+    width: 55px;
+    height: 55px;
+    font-size: 1.3em;
+  }
+
+  .chatbot-message-content {
+    max-width: 85%;
+    font-size: 0.9em;
+  }
+
+  .chatbot-input {
+    font-size: 0.9em;
+    padding: 10px 12px;
+  }
+}
+
+/* Typing Indicator Animation */
+.typing-indicator {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 16px;
+  background: rgba(8, 217, 214, 0.15);
+  border-radius: 12px;
+  border-left: 3px solid #08d9d6;
+}
+
+.typing-dot {
+  width: 8px;
+  height: 8px;
+  background: #08d9d6;
+  border-radius: 50%;
+  animation: typingBounce 1.4s infinite;
+}
+
+.typing-dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typing-dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes typingBounce {
+  0%, 60%, 100% {
+    transform: translateY(0);
+    opacity: 0.7;
+  }
+  30% {
+    transform: translateY(-10px);
+    opacity: 1;
+  }
+}

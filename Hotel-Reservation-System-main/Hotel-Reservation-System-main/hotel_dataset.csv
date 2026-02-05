@@ -1,0 +1,101 @@
+customer_id,room_no,regular_customer,health_issue,issue_type,issue_priority,food_preference,recommended_food,food_price,offer_applied,discount_percentage,request_confirmed,reported_to_management,management_action_status
+C001,101,Yes,Yes,AC not working,High,Low spice,Vegetable soup,180,Yes,20,Yes,Yes,In Progress
+C002,102,No,No,WiFi issue,Medium,Normal,Chicken fried rice,250,No,0,Yes,Yes,Resolved
+C003,103,Yes,Yes,Room cleaning,Medium,Low oil,Idli & Sambar,120,Yes,15,Yes,No,Not Required
+C004,104,No,No,TV not working,Low,Spicy,Veg biryani,220,No,0,Yes,No,Not Required
+C005,105,Yes,Yes,Food delay,High,No spice,Curd rice,100,Yes,25,Yes,Yes,Resolved
+C006,106,No,No,Water leakage,High,Normal,Chapati & curry,150,No,0,Yes,Yes,In Progress
+C007,107,Yes,No,Room lighting,Low,Normal,Paneer dosa,160,Yes,10,Yes,No,Not Required
+C008,108,Yes,Yes,AC noise,Medium,Low spice,Tomato soup,140,Yes,15,Yes,Yes,Resolved
+C009,109,No,No,Extra towel,Low,Normal,Veg sandwich,120,No,0,Yes,No,Not Required
+C010,110,Yes,Yes,Medical help,High,No spice,Rice porridge,130,Yes,30,Yes,Yes,Resolved
+C011,111,No,No,Room service,Medium,Normal,Chicken noodles,240,No,0,Yes,Yes,Resolved
+C012,112,Yes,Yes,AC not working,High,Low spice,Vegetable soup,180,Yes,20,Yes,Yes,In Progress
+C013,113,Yes,No,WiFi issue,Medium,Normal,Paneer fried rice,210,Yes,10,Yes,Yes,Resolved
+C014,114,No,No,Room cleaning,Low,Normal,Veg meals,200,No,0,Yes,No,Not Required
+C015,115,Yes,Yes,Food delay,High,No spice,Curd rice,100,Yes,25,Yes,Yes,Resolved
+C016,116,No,No,TV not working,Medium,Spicy,Chicken biryani,300,No,0,Yes,Yes,In Progress
+C017,117,Yes,Yes,Medical help,High,No spice,Rice porridge,120,Yes,30,Yes,Yes,Resolved
+C018,118,Yes,No,Extra pillow,Low,Normal,Veg sandwich,120,Yes,10,Yes,No,Not Required
+C019,119,No,No,AC noise,Medium,Normal,Fried rice,220,No,0,Yes,Yes,Resolved
+C020,120,Yes,Yes,Room service,Medium,Low spice,Vegetable soup,180,Yes,15,Yes,No,Not Required
+C021,121,No,No,WiFi issue,High,Normal,Chicken noodles,240,No,0,Yes,Yes,In Progress
+C022,122,Yes,Yes,Food delay,High,No spice,Curd rice,100,Yes,25,Yes,Yes,Resolved
+C023,123,Yes,No,Room cleaning,Low,Normal,Veg meals,200,Yes,10,Yes,No,Not Required
+C024,124,No,No,TV not working,Medium,Spicy,Veg biryani,220,No,0,Yes,Yes,Resolved
+C025,125,Yes,Yes,AC not working,High,Low spice,Vegetable soup,180,Yes,20,Yes,Yes,In Progress
+C026,126,No,No,Water leakage,High,Normal,Chapati & curry,150,No,0,Yes,Yes,In Progress
+C027,127,Yes,No,Extra towel,Low,Normal,Veg sandwich,120,Yes,10,Yes,No,Not Required
+C028,128,Yes,Yes,Medical help,High,No spice,Rice porridge,120,Yes,30,Yes,Yes,Resolved
+C029,129,No,No,Room service,Medium,Normal,Chicken fried rice,250,No,0,Yes,Yes,Resolved
+C030,130,Yes,Yes,Food delay,High,No spice,Curd rice,100,Yes,25,Yes,Yes,Resolved
+C031,131,Yes,No,WiFi issue,Medium,Normal,Paneer fried rice,210,Yes,10,Yes,Yes,Resolved
+C032,132,No,No,Room cleaning,Low,Normal,Veg meals,200,No,0,Yes,No,Not Required
+C033,133,Yes,Yes,AC noise,Medium,Low spice,Tomato soup,140,Yes,15,Yes,Yes,Resolved
+C034,134,No,No,TV not working,Low,Spicy,Veg biryani,220,No,0,Yes,No,Not Required
+C035,135,Yes,Yes,Medical help,High,No spice,Rice porridge,120,Yes,30,Yes,Yes,Resolved
+C036,136,No,No,Water leakage,High,Normal,Chapati & curry,150,No,0,Yes,Yes,In Progress
+C037,137,Yes,No,Extra towel,Low,Normal,Veg sandwich,120,Yes,10,Yes,No,Not Required
+C038,138,Yes,Yes,Food delay,High,No spice,Curd rice,100,Yes,25,Yes,Yes,Resolved
+C039,139,No,No,Room service,Medium,Normal,Chicken noodles,240,No,0,Yes,Yes,Resolved
+C040,140,Yes,Yes,AC not working,High,Low spice,Vegetable soup,180,Yes,20,Yes,Yes,In Progress
+C041,141,No,No,WiFi issue,Medium,Normal,Chicken fried rice,250,No,0,Yes,Yes,Resolved
+C042,142,Yes,Yes,Room cleaning,Medium,Low oil,Idli & Sambar,120,Yes,15,Yes,No,Not Required
+C043,143,No,No,TV not working,Low,Spicy,Veg biryani,220,No,0,Yes,No,Not Required
+C044,144,Yes,Yes,Food delay,High,No spice,Curd rice,100,Yes,25,Yes,Yes,Resolved
+C045,145,No,No,Water leakage,High,Normal,Chapati & curry,150,No,0,Yes,Yes,In Progress
+C046,146,Yes,No,Room lighting,Low,Normal,Paneer dosa,160,Yes,10,Yes,No,Not Required
+C047,147,Yes,Yes,AC noise,Medium,Low spice,Tomato soup,140,Yes,15,Yes,Yes,Resolved
+C048,148,No,No,Extra towel,Low,Normal,Veg sandwich,120,No,0,Yes,No,Not Required
+C049,149,Yes,Yes,Medical help,High,No spice,Rice porridge,120,Yes,30,Yes,Yes,Resolved
+C050,150,No,No,Room service,Medium,Normal,Chicken noodles,240,No,0,Yes,Yes,Resolved
+C051,151,Yes,Yes,AC not working,High,Low spice,Vegetable soup,180,Yes,20,Yes,Yes,In Progress
+C052,152,No,No,WiFi issue,Medium,Normal,Chicken fried rice,250,No,0,Yes,Yes,Resolved
+C053,153,Yes,Yes,Room cleaning,Medium,Low oil,Idli & Sambar,120,Yes,15,Yes,No,Not Required
+C054,154,No,No,TV not working,Low,Spicy,Veg biryani,220,No,0,Yes,No,Not Required
+C055,155,Yes,Yes,Food delay,High,No spice,Curd rice,100,Yes,25,Yes,Yes,Resolved
+C056,156,No,No,Water leakage,High,Normal,Chapati & curry,150,No,0,Yes,Yes,In Progress
+C057,157,Yes,No,Room lighting,Low,Normal,Paneer dosa,160,Yes,10,Yes,No,Not Required
+C058,158,Yes,Yes,AC noise,Medium,Low spice,Tomato soup,140,Yes,15,Yes,Yes,Resolved
+C059,159,No,No,Extra towel,Low,Normal,Veg sandwich,120,No,0,Yes,No,Not Required
+C060,160,Yes,Yes,Medical help,High,No spice,Rice porridge,120,Yes,30,Yes,Yes,Resolved
+C061,161,No,No,Room service,Medium,Normal,Chicken noodles,240,No,0,Yes,Yes,Resolved
+C062,162,Yes,Yes,AC not working,High,Low spice,Vegetable soup,180,Yes,20,Yes,Yes,In Progress
+C063,163,Yes,No,WiFi issue,Medium,Normal,Paneer fried rice,210,Yes,10,Yes,Yes,Resolved
+C064,164,No,No,Room cleaning,Low,Normal,Veg meals,200,No,0,Yes,No,Not Required
+C065,165,Yes,Yes,Food delay,High,No spice,Curd rice,100,Yes,25,Yes,Yes,Resolved
+C066,166,No,No,TV not working,Medium,Spicy,Chicken biryani,300,No,0,Yes,Yes,In Progress
+C067,167,Yes,Yes,Medical help,High,No spice,Rice porridge,120,Yes,30,Yes,Yes,Resolved
+C068,168,Yes,No,Extra pillow,Low,Normal,Veg sandwich,120,Yes,10,Yes,No,Not Required
+C069,169,No,No,AC noise,Medium,Normal,Fried rice,220,No,0,Yes,Yes,Resolved
+C070,170,Yes,Yes,Room service,Medium,Low spice,Vegetable soup,180,Yes,15,Yes,No,Not Required
+C071,171,No,No,WiFi issue,High,Normal,Chicken noodles,240,No,0,Yes,Yes,In Progress
+C072,172,Yes,Yes,Food delay,High,No spice,Curd rice,100,Yes,25,Yes,Yes,Resolved
+C073,173,Yes,No,Room cleaning,Low,Normal,Veg meals,200,Yes,10,Yes,No,Not Required
+C074,174,No,No,TV not working,Medium,Spicy,Veg biryani,220,No,0,Yes,Yes,Resolved
+C075,175,Yes,Yes,AC not working,High,Low spice,Vegetable soup,180,Yes,20,Yes,Yes,In Progress
+C076,176,No,No,Water leakage,High,Normal,Chapati & curry,150,No,0,Yes,Yes,In Progress
+C077,177,Yes,No,Extra towel,Low,Normal,Veg sandwich,120,Yes,10,Yes,No,Not Required
+C078,178,Yes,Yes,Medical help,High,No spice,Rice porridge,120,Yes,30,Yes,Yes,Resolved
+C079,179,No,No,Room service,Medium,Normal,Chicken fried rice,250,No,0,Yes,Yes,Resolved
+C080,180,Yes,Yes,Food delay,High,No spice,Curd rice,100,Yes,25,Yes,Yes,Resolved
+C081,181,Yes,No,WiFi issue,Medium,Normal,Paneer fried rice,210,Yes,10,Yes,Yes,Resolved
+C082,182,No,No,Room cleaning,Low,Normal,Veg meals,200,No,0,Yes,No,Not Required
+C083,183,Yes,Yes,AC noise,Medium,Low spice,Tomato soup,140,Yes,15,Yes,Yes,Resolved
+C084,184,No,No,TV not working,Low,Spicy,Veg biryani,220,No,0,Yes,No,Not Required
+C085,185,Yes,Yes,Medical help,High,No spice,Rice porridge,120,Yes,30,Yes,Yes,Resolved
+C086,186,No,No,Water leakage,High,Normal,Chapati & curry,150,No,0,Yes,Yes,In Progress
+C087,187,Yes,No,Extra towel,Low,Normal,Veg sandwich,120,Yes,10,Yes,No,Not Required
+C088,188,Yes,Yes,Food delay,High,No spice,Curd rice,100,Yes,25,Yes,Yes,Resolved
+C089,189,No,No,Room service,Medium,Normal,Chicken noodles,240,No,0,Yes,Yes,Resolved
+C090,190,Yes,Yes,AC not working,High,Low spice,Vegetable soup,180,Yes,20,Yes,Yes,In Progress
+C091,191,No,No,WiFi issue,Medium,Normal,Chicken fried rice,250,No,0,Yes,Yes,Resolved
+C092,192,Yes,Yes,Room cleaning,Medium,Low oil,Idli & Sambar,120,Yes,15,Yes,No,Not Required
+C093,193,No,No,TV not working,Low,Spicy,Veg biryani,220,No,0,Yes,No,Not Required
+C094,194,Yes,Yes,Food delay,High,No spice,Curd rice,100,Yes,25,Yes,Yes,Resolved
+C095,195,No,No,Water leakage,High,Normal,Chapati & curry,150,No,0,Yes,Yes,In Progress
+C096,196,Yes,No,Room lighting,Low,Normal,Paneer dosa,160,Yes,10,Yes,No,Not Required
+C097,197,Yes,Yes,AC noise,Medium,Low spice,Tomato soup,140,Yes,15,Yes,Yes,Resolved
+C098,198,No,No,Extra towel,Low,Normal,Veg sandwich,120,No,0,Yes,No,Not Required
+C099,199,Yes,Yes,Medical help,High,No spice,Rice porridge,120,Yes,30,Yes,Yes,Resolved
+C100,200,No,No,Room service,Medium,Normal,Chicken noodles,240,No,0,Yes,Yes,Resolved
