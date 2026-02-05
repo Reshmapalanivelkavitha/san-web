@@ -1,0 +1,145 @@
+# HotelEase Chatbot - Git Ignore File
+# ====================================
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# API Keys and Credentials
+*.key
+*.pem
+*.cert
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+.venv
+venv/
+ENV/
+env/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+virtualenv/
+.virtualenv
+.python-version
+
+# IDE and Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+
+# Node modules (if using Node)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+.mongodb_cache/
+
+# Test outputs
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+junit.xml
+
+# Exported conversations (optional - keep if you want to store)
+# chat_history_*.json
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+$RECYCLE.BIN/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+tmp/
+temp/
+
+# IDE files
+.vscode/
+.idea/
+.sublime-text
+.code/
+.vim/
+
+# Package manager
+package-lock.json
+yarn.lock
+poetry.lock
+
+# Distribution
+dist/
+build/
+*.tar.gz
+*.zip
+
+# Environment specific
+.env.test
+.env.staging
+
+# Config overrides (keep template, ignore actual)
+# .env.override
+# config.local.py
